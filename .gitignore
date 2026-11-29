@@ -1,0 +1,30 @@
+# Ambientes virtuais
+.venv/
+venv/
+ENV/
+env/
+
+# Byte-compiled / Caches do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Linters e formatadores
+.ruff_cache/
+.mypy_cache/
+
+# Build do MkDocs
+site/
+
+# Apostila e materiais de apoio
+apostila/
+
+# Configurações do VS Code (manter apenas settings compartilhados se desejar)
+.vscode/*
+!.vscode/settings.json

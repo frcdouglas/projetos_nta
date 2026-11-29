@@ -1,0 +1,26 @@
+site_name: Projeto 0
+site_description: Documentação do Projeto 0 - Consulta de Fatos Aleatórios
+site_author: Douglas' Analytics
+
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Mudar para modo escuro
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Mudar para modo claro
+  features:
+    - content.code.copy
+    - navigation.top
+
+nav:
+  - Início: index.md
