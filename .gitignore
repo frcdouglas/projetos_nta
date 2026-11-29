@@ -25,6 +25,5 @@ site/
 # Apostila e materiais de apoio
 apostila/
 
-# Configurações do VS Code (manter apenas settings compartilhados se desejar)
-.vscode/*
-!.vscode/settings.json
+# Configurações locais do VS Code
+.vscode/
